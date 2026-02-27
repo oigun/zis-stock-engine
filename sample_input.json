@@ -1,0 +1,11 @@
+{
+  "BullDiv": true,
+  "MACD_Cross": true,
+  "DoubleBottom": true,
+  "RSI": 55,
+  "VolumeIncrease": true,
+
+  "IntradayGain": 5.5,
+  "CloseNearHigh": true,
+  "VolumeGrowth10": true
+}
