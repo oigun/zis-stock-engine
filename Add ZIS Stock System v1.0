@@ -1,0 +1,39 @@
+
+
+# ZIS SCG-1.5 Stock Investment System
+
+Version: 1.0
+Created: 2026-02-27
+
+## 📌 System Overview
+SCG-1.5 (Profit-Weighted Structural Gate)
+
+Structure Score (100 pts) +
+Profit Strength Weight (30 pts) = Total 130 pts
+
+## 🔹 Structure Score (100)
+
+- Bullish Divergence: 20
+- MACD Cross Up: 20
+- Double Bottom Confirmation: 20
+- RSI Stable Rise (40~60 zone): 20
+- Volume Increase: 20
+
+## 🔹 Profit Strength Weight (30)
+
+- +4% Intraday Gain: +10
+- +6% Intraday Gain: +15
+- Close within 2% of High: +5
+- Volume Growth >10%: +5
+
+## 🎯 Ranking Logic
+
+110+ → Strong Hold  
+95~109 → Monitor  
+Below 95 → Replace  
+
+## 📂 Files
+
+- system.py → Core scoring engine
+- sample_input.json → Example data format
+
